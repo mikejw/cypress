@@ -90,6 +90,7 @@ class CypressController
             $request->input('command'),
             $request->input('parameters', [])
         );
+        return json_encode(Artisan::output());
     }
 
     public function csrfToken()
